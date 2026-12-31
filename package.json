@@ -46,6 +46,6 @@
   },
   "resolutions": {
     "glob": "14.0.6",
-    "**/test-exclude/minimatch": "11.0.10"
+    "**/test-exclude/minimatch": "11.0.25"
   }
 }
